@@ -1,0 +1,25 @@
+bu dasturni yurgizish uchun nodejsni ishga tushiring va o'rnating, bu zip ichida bor!
+
+undan so'ng git bash ni ornating bu ham zipni ichida bor!
+
+undan so'ng gitbashni yurgizing.
+va yozing "bash ./register.sh"
+
+va numberga seria kiriting!
+yil, oy, kunni kiritng. keyin username va passwordni kiriting!
+
+keyin tayyor va "bash ./login.sh" ni yozing. 
+username va passwordni kiriting!
+va sizga chiqarib berilgan uzun tushunarsiz sozni CTRL + INSERT qilib kopiya qiling
+
+va "tokn =" qilib SHIFT + INSERT Qilib haligi kopiya qilingan narsani tashlang!
+
+yani tokn="xiasuadhudbuasdbasindasidwbuieoirhqiwonioasndosadiasmsaiodniasndqwidniaodnisadnosadnasodn" shunaqa
+
+va "bash all.sh" qilib yurgizing
+
+
+va tayyor yaqin 15 sekund ichida sizga sertifikat kelib tushadi agar kelmasa, yana boshqatdan  "bash all.sh"
+
+agar tushunmovchiliklar bolsa telegram: @yerusalim
+insta: @yelisei.krupin

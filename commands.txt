@@ -1,0 +1,4 @@
+1. bash register.sh
+2. bash login.sh
+3. export tokn=" % token % "
+4. bash all.sh $tokn
